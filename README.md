@@ -39,11 +39,6 @@ Applied the following profiles to the allowed traffic:
 
 - Palo Alto Networks firewall (PAN-OS web interface)
 
-## Repository Contents
-
-- `screenshots/` - Screenshots of the interface, zone, NAT, policy and profile settings
-- `docs/` - Notes on the configuration steps and test results
-
 ## What I Learned
 
 - How security zones and interfaces work together on a Palo Alto firewall
